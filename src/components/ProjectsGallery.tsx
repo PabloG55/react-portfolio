@@ -25,9 +25,9 @@ const projects: Project[] = [
     video: "/projects/trainpilot/demo.mp4", poster: "/projects/trainpilot/poster.webp", gif: "/projects/trainpilot/demo.gif",
   },
   {
-    id: "skipper", name: "Skipper",
+    id: "skipper", name: "Skipper", live: true,
     tech: ["React Native", "TypeScript", "WKWebView", "Swift"],
-    href: "https://skipper.pablogarces.dev",
+    href: "https://apps.apple.com/us/app/skipper-browser/id6801750405", website: "https://skipper.pablogarces.dev",
     video: "/projects/skipper/queue-profiles.mp4", poster: "/projects/skipper/queue-profiles.webp", gif: "/projects/skipper/queue-profiles.gif",
   },
   {

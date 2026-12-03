@@ -59,9 +59,9 @@ const en = {
       caption: "Product walkthrough · running, lifting, and Apple Watch",
     },
     skipper: {
-      category: "iOS · v2", status: "In development",
+      category: "iOS · iPadOS", status: "On the App Store",
       subtitle: "Watch videos with fewer ads.",
-      description: "Skipper blocks ads and trackers by default and automatically skips supported video ads. The second version adds a native personal library: save a video, queue the next one, and pick up at your last playback position. Browsing and playback run in separate WebViews, so opening another page doesn’t tear down the player.",
+      description: "Skipper blocks ads and trackers by default and puts a Skip button on supported video ads, so you decide when to skip; sponsor reads inside videos are skipped too. A native personal library lets you save a video, queue the next one, and pick up at your last playback position. Browsing and playback run in separate WebViews, so opening another page doesn’t tear down the player.",
       detail: "Each profile gets its own library and sign-ins. Private mode keeps the queue in memory and saves no history. Saved videos are links and metadata, rather than downloads.",
       linkLabel: "About Skipper",
       caption: "Queue and profiles · current iOS UI",

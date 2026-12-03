@@ -60,9 +60,9 @@ const es: Dict = {
       caption: "Recorrido del producto · carrera, pesas y Apple Watch",
     },
     skipper: {
-      category: "iOS · v2", status: "En desarrollo",
+      category: "iOS · iPadOS", status: "En la App Store",
       subtitle: "Mira videos con menos anuncios.",
-      description: "Skipper bloquea anuncios y rastreadores por defecto y salta solo los anuncios de video compatibles. La segunda versión agrega una biblioteca personal nativa: guarda un video, pon el siguiente en cola y sigue desde donde lo dejaste. La navegación y la reproducción corren en WebViews separadas, así que abrir otra página no cierra el reproductor.",
+      description: "Skipper bloquea anuncios y rastreadores por defecto y pone un botón Skip en los anuncios de video compatibles, para que tú decidas cuándo saltarlos; también salta los patrocinios dentro de los videos. Su biblioteca personal nativa te deja guardar un video, poner el siguiente en cola y seguir desde donde lo dejaste. La navegación y la reproducción corren en WebViews separadas, así que abrir otra página no cierra el reproductor.",
       detail: "Cada perfil tiene su propia biblioteca y sus propias sesiones. El modo privado mantiene la cola en memoria y no guarda historial. Los videos guardados son enlaces y metadatos, no descargas.",
       linkLabel: "Sobre Skipper",
       caption: "Cola y perfiles · interfaz actual de iOS",
