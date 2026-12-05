@@ -13,7 +13,7 @@ export const dynamic = 'force-static';
 
 export default function TrainPilotTerms() {
   return (
-    <DocPage appName="TrainPilot" title="Terms of Service" lastUpdated="November 12, 2026">
+    <DocPage appName="TrainPilot" title="Terms of Service" lastUpdated="December 5, 2026">
       <section>
         <p>
           These Terms of Service (&quot;Terms&quot;) govern your use of{' '}
@@ -227,9 +227,9 @@ export default function TrainPilotTerms() {
         <h2 className={styles.h2}>14. Governing Law</h2>
         <p>
           These Terms shall be governed by and construed in accordance with the laws of the State
-          of Florida, United States, without regard to its conflict-of-law provisions. Any disputes
-          arising from these Terms or your use of TrainPilot shall be resolved in the courts
-          located in Miami-Dade County, Florida.
+          of North Carolina, United States, without regard to its conflict-of-law provisions. Any
+          disputes arising from these Terms or your use of TrainPilot shall be resolved in the
+          courts located in Mecklenburg County, North Carolina.
         </p>
       </section>
 
