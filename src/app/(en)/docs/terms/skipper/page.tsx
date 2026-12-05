@@ -52,7 +52,7 @@ export default function SkipperTerms() {
     <DocPage
       appName="Skipper Browser"
       title="Terms of Use"
-      lastUpdated="December 3, 2026"
+      lastUpdated="December 5, 2026"
       accentColor="#FF4E45"
     >
       <section>
@@ -307,9 +307,9 @@ export default function SkipperTerms() {
         <h2 className={styles.h2}>15. Governing Law</h2>
         <p>
           These Terms shall be governed by and construed in accordance with the laws of the State of
-          Florida, United States, without regard to its conflict-of-law provisions. Any disputes
-          arising from these Terms or your use of Skipper shall be resolved in the courts located in
-          Miami-Dade County, Florida.
+          North Carolina, United States, without regard to its conflict-of-law provisions. Any
+          disputes arising from these Terms or your use of Skipper shall be resolved in the courts
+          located in Mecklenburg County, North Carolina.
         </p>
       </section>
 
