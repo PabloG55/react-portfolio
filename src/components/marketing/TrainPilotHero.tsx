@@ -4,26 +4,27 @@ import Image from "next/image";
 import { useState } from "react";
 import styles from "./trainpilot.module.css";
 
-const screens = {
-  run: { src: "/marketing/trainpilot-run-home.webp", alt: "TrainPilot Run home: this week's schedule and today's threshold intervals workout" },
-  gym: { src: "/marketing/trainpilot-gym-workout-detail.webp", alt: "TrainPilot gym summary for Push Day: 55 minutes, 12 sets, 3,621 kg and the muscles worked" },
-};
+type HeroCopy = { h1: string; run: string[]; runSub: string; gym: string[]; gymSub: string; switchLabel: string; runMode: string; gymMode: string; runAlt: string; gymAlt: string; download: string; note: string };
 
-export default function TrainPilotHero({ store }: { store: string }) {
+export default function TrainPilotHero({ store, copy }: { store: string; copy: HeroCopy }) {
   const [mode, setMode] = useState<"run" | "gym">("run");
+  const screens = {
+    run: { src: "/marketing/trainpilot-run-home.webp", alt: copy.runAlt },
+    gym: { src: "/marketing/trainpilot-gym-workout-detail.webp", alt: copy.gymAlt },
+  };
 
   return <section className={styles.hero} data-mode={mode} aria-labelledby="tp-title">
     <div className={styles.field} aria-hidden="true"><span /><span /></div>
-    <h1 id="tp-title" className={styles.srOnly}>A plan for your runs. A logbook for your lifts.</h1>
+    <h1 id="tp-title" className={styles.srOnly}>{copy.h1}</h1>
     <div className={`${styles.container} ${styles.heroGrid}`}>
       <div className={`${styles.side} ${styles.sideRun}`}>
-        <p className={styles.display} aria-hidden="true"><span>A plan</span> <span>for your</span> <span className={styles.runWord}>runs.</span></p>
-        <p className={styles.sub}>Built around your race, your current times and the days you can train.</p>
+        <p className={styles.display} aria-hidden="true"><span>{copy.run[0]}</span> <span>{copy.run[1]}</span> <span className={styles.runWord}>{copy.run[2]}</span></p>
+        <p className={styles.sub}>{copy.runSub}</p>
       </div>
       <div className={styles.center}>
-        <div className={styles.switch} role="group" aria-label="Show the app in run or gym mode">
-          <button type="button" aria-pressed={mode === "run"} onClick={() => setMode("run")}>Run</button>
-          <button type="button" aria-pressed={mode === "gym"} onClick={() => setMode("gym")}>Gym</button>
+        <div className={styles.switch} role="group" aria-label={copy.switchLabel}>
+          <button type="button" aria-pressed={mode === "run"} onClick={() => setMode("run")}>{copy.runMode}</button>
+          <button type="button" aria-pressed={mode === "gym"} onClick={() => setMode("gym")}>{copy.gymMode}</button>
         </div>
         <div className={styles.phone}>
           <div className={styles.screen}>
@@ -35,13 +36,13 @@ export default function TrainPilotHero({ store }: { store: string }) {
           </div>
         </div>
         <div className={styles.cta}>
-          <a className={styles.button} href={store}>Download on the App Store</a>
-          <p className={styles.note}>Free for iPhone and Apple Watch. No ads. English and Spanish.</p>
+          <a className={styles.button} href={store}>{copy.download}</a>
+          <p className={styles.note}>{copy.note}</p>
         </div>
       </div>
       <div className={`${styles.side} ${styles.sideGym}`}>
-        <p className={styles.display} aria-hidden="true"><span>A logbook</span> <span>for your</span> <span className={styles.gymWord}>lifts.</span></p>
-        <p className={styles.sub}>Log every set. Progression shows when to add weight and when to back off.</p>
+        <p className={styles.display} aria-hidden="true"><span>{copy.gym[0]}</span> <span>{copy.gym[1]}</span> <span className={styles.gymWord}>{copy.gym[2]}</span></p>
+        <p className={styles.sub}>{copy.gymSub}</p>
       </div>
     </div>
   </section>;

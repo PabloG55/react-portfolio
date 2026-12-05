@@ -11,7 +11,11 @@ const nextConfig: NextConfig = {
           "/support": `/docs/support/${app}`,
           "/terms": `/docs/terms/${app}`,
         };
-        if (app === "trainpilot") pages["/delete-account"] = "/docs/delete-account/trainpilot";
+        if (app === "trainpilot") {
+          pages["/delete-account"] = "/docs/delete-account/trainpilot";
+          pages["/es"] = "/es/trainpilot";
+          pages["/sitemap.xml"] = "/trainpilot/sitemap.xml";
+        }
         return Object.entries(pages).map(([source, destination]) => ({
           source,
           destination,
