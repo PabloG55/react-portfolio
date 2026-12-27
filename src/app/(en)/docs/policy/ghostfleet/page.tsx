@@ -50,7 +50,7 @@ export default function GhostfleetPrivacy() {
         <p>Then we have what you sent and the address you sent it from. We use them only to look into the report, and we delete them if you ask.</p>
         <h2 className={styles.h2}>What the app asks your phone for</h2>
         <ul className={styles.ul}>
-          <li className={styles.li}><strong>The camera,</strong> for a photo you take to send to your computer. On an iPhone it also reads the code that connects your computer, and nothing of that picture is kept or sent.</li>
+          <li className={styles.li}><strong>The camera,</strong> for a photo you take to send to your computer. Where the app has a button for it, it also reads the code that connects your computer, and nothing of that picture is kept or sent.</li>
           <li className={styles.li}><strong>The microphone,</strong> only while you record a voice note or talk to the app in voice mode. It closes when you leave the app. A note you had begun then waits in the open app, and goes only if you send it. A recording is not saved on the phone.</li>
           <li className={styles.li}><strong>Your fingerprint or your face,</strong> to open the app, and again before some actions, such as stopping a session or changing what a helper may do.</li>
           <li className={styles.li}><strong>On an iPhone, also</strong> notifications and dictation, each one when you turn it on.</li>
@@ -104,7 +104,7 @@ export default function GhostfleetPrivacy() {
         <p>Entonces tenemos lo que enviaste y la dirección desde la que lo enviaste. Los usamos solo para revisar el reporte, y los borramos si nos lo pides.</p>
         <h2 className={styles.h2}>Lo que la app le pide a tu teléfono</h2>
         <ul className={styles.ul}>
-          <li className={styles.li}><strong>La cámara,</strong> para una foto que tomas y envías a tu computadora. En un iPhone también lee el código que conecta tu computadora, y nada de esa imagen se guarda ni se envía.</li>
+          <li className={styles.li}><strong>La cámara,</strong> para una foto que tomas y envías a tu computadora. Donde la app tiene un botón para eso, también lee el código que conecta tu computadora, y nada de esa imagen se guarda ni se envía.</li>
           <li className={styles.li}><strong>El micrófono,</strong> solo mientras grabas una nota de voz o hablas con la app en modo de voz. Se cierra cuando sales de la app. Una nota que habías empezado espera en la app abierta, y se envía solo si tú la envías. La grabación no se guarda en el teléfono.</li>
           <li className={styles.li}><strong>Tu huella o tu cara,</strong> para abrir la app, y otra vez antes de algunas acciones, como detener una sesión o cambiar lo que puede hacer un ayudante.</li>
           <li className={styles.li}><strong>En un iPhone, además,</strong> las notificaciones y el dictado, cada uno cuando lo activas.</li>
