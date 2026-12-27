@@ -29,7 +29,8 @@ const nextConfig: NextConfig = {
         destination: "https://trainpilot-routine.pasebarona.workers.dev/r/:code",
         has: [{ type: "host" as const, value: "trainpilot\\.pablogarces\\.dev" }],
       },
-      { source: "/", destination: "/ghostfleet", has: [{ type: "host" as const, value: "ghostfleet\\.pablogarces\\.dev" }] }],
+      { source: "/", destination: "/ghostfleet", has: [{ type: "host" as const, value: "ghostfleet\\.pablogarces\\.dev" }] },
+      { source: "/privacy", destination: "/docs/policy/ghostfleet", has: [{ type: "host" as const, value: "ghostfleet\\.pablogarces\\.dev" }] }],
     };
   },
 };
